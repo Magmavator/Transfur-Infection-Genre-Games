@@ -2,7 +2,7 @@ name: Update Game Data
 
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '17 */5 * * *'
   push:
     branches: [ main ]
     paths:
